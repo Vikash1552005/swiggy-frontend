@@ -1,0 +1,176 @@
+@import "tailwindcss";
+.auth-wrapper {
+  min-height: 100vh;
+  background: #f2f2f7; /* iOS background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 20px !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  border: none;
+}
+
+.ant-input,
+.ant-input-password {
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
+.ant-btn-primary {
+  border-radius: 14px;
+  height: 44px;
+  font-weight: 600;
+}
+
+.bgimg {
+  background-size: cover;
+  background-position: center;
+}
+.bgcolor {
+  background: rgba(255, 255, 255, 0.05) !important; /* Thoda aur transparent for modern look */
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  /* border-radius: 16px; */
+}
+
+.bgcolorCarts {
+  background: rgba(255, 255, 255, 0.05) !important; /* Thoda aur transparent for modern look */
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+}
+.whitetext {
+  color: rgba(255, 255, 255, 0.82) !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25),
+   0 4px 12px rgba(0, 0, 0, 0.35);
+}
+/* ===============================
+   INPUT + PASSWORD (BASE)
+================================ */
+.ant-input,
+.ant-input-password {
+  color: rgba(255, 255, 255, 0.85) !important;
+  background-color: transparent !important;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  border-radius: 12px;
+}
+
+/* Actual input inside Password */
+.ant-input-password input {
+  color: rgba(255, 255, 255, 0.85) !important;
+  background: transparent !important;
+  outline: none !important;
+}
+
+/* ===============================
+   PLACEHOLDER
+================================ */
+.ant-input::placeholder,
+.ant-input-password input::placeholder {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.ant-input:focus::placeholder,
+.ant-input-password input:focus::placeholder {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* ===============================
+   FOCUS → GREEN OUTLINE (IMPORTANT)
+   Focus wrapper pe lagta hai
+================================ */
+.ant-input:focus,
+.ant-input-focused,
+.ant-input-password-focused {
+  border-color: #22c55e !important;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.35) !important;
+}
+
+/* ===============================
+   REMOVE INNER INPUT BORDER
+================================ */
+.passworsinput input {
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+}
+
+/* ===============================
+   PASSWORD EYE ICON
+================================ */
+.ant-input-password .ant-input-password-icon {
+  color: rgba(255, 255, 255, 0.9) !important;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.ant-input-password .ant-input-password-icon:hover {
+  color: #22c55e !important;
+}
+/* Password input wrapper (stable classes) */
+.ant-input-password-focused,
+.ant-input-affix-wrapper-focused {
+  border-color: #22c55e !important;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.35) !important;
+}
+.lable-text label {
+  color: #ffffff !important;
+  font-size:16px !important;
+}
+/* styles.css or your component css file */
+.custom-button {
+  width: 100%;
+  padding: 10px 0;
+  border-radius: 12px;
+  font-weight: 500;
+  color: #ffffff !important ;
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1) !important;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.custom-button:hover {
+  background-color: rgba(0, 122, 255, 0.4) !important;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+
+}
+.Flexmainclass{
+  display: flex;
+  flex-wrap: wrap;
+
+  align-items: center;
+  margin: 0 auto !important;
+}
+
+
+/* Hide scrollbar but allow scroll */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+
+/* styles.css ya global.css */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE, Edge */
+  scrollbar-width: none; /* Firefox */
+}
